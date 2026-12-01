@@ -26,13 +26,13 @@ A computer engineering team project developed for the **Jordan National Semicond
 
 ## Technology stack
 
-| Technology | Role |
-| --- | --- |
-| Verilog HDL | RTL modules, datapaths, control logic and testbenches |
-| MIPS-based ISA | 32-bit instruction encoding and register-based architecture |
-| Quartus Prime | Hardware design projects and compilation workflow |
-| Questa | RTL simulation and waveform inspection |
-| Java | Assembler and experimental instruction scheduler described in the report |
+| Technology     | Role                                                                     |
+| -------------- | ------------------------------------------------------------------------ |
+| Verilog HDL    | RTL modules, datapaths, control logic and testbenches                    |
+| MIPS-based ISA | 32-bit instruction encoding and register-based architecture              |
+| Quartus Prime  | Hardware design projects and compilation workflow                        |
+| Questa         | RTL simulation and waveform inspection                                   |
+| Java           | Assembler and experimental instruction scheduler described in the report |
 
 ## Processor architectures
 
@@ -60,7 +60,7 @@ flowchart LR
     NEXT --> PC
 ```
 
-*Simplified conceptual datapath. The full design appears in Figure 3.10 of the development report (printed p. 23).*
+_Simplified conceptual datapath. The full design appears in Figure 3.10 of the development report (printed p. 23)._
 
 Key implementation details:
 
@@ -93,25 +93,25 @@ flowchart LR
     ID -. Branch resolution .-> BP
 ```
 
-*Simplified pipeline overview; not a complete wiring diagram. See Figure 3.55 (printed p. 58) for the integrated datapath.*
+_Simplified pipeline overview; not a complete wiring diagram. See Figure 3.55 (printed p. 58) for the integrated datapath._
 
-| Stage | Responsibility |
-| --- | --- |
-| IF — Instruction Fetch | Fetch an instruction and select the next program counter |
+| Stage                   | Responsibility                                                                              |
+| ----------------------- | ------------------------------------------------------------------------------------------- |
+| IF — Instruction Fetch  | Fetch an instruction and select the next program counter                                    |
 | ID — Instruction Decode | Decode instructions, read registers, generate control signals and resolve branch conditions |
-| EX — Execute | Perform ALU operations and calculate memory addresses |
-| MEM — Memory Access | Read or write data memory when required |
-| WB — Write-back | Commit instruction results to the register file |
+| EX — Execute            | Perform ALU operations and calculate memory addresses                                       |
+| MEM — Memory Access     | Read or write data memory when required                                                     |
+| WB — Write-back         | Commit instruction results to the register file                                             |
 
 ### Pipeline hazard management
 
-| Mechanism | Implementation purpose |
-| --- | --- |
-| Hazard detection | Identify instruction dependencies that cannot be resolved by forwarding alone |
-| Data forwarding | Bypass pending register results to dependent instructions, including ALU operands, branch comparisons and store data where required |
-| Pipeline stalls | Hold fetch/decode state and insert a bubble when an operand is not yet available |
-| Pipeline flushing | Discard incorrectly fetched instructions and redirect execution after control-flow changes |
-| Branch prediction | Predict branch direction and target to reduce control-flow penalties |
+| Mechanism         | Implementation purpose                                                                                                              |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Hazard detection  | Identify instruction dependencies that cannot be resolved by forwarding alone                                                       |
+| Data forwarding   | Bypass pending register results to dependent instructions, including ALU operands, branch comparisons and store data where required |
+| Pipeline stalls   | Hold fetch/decode state and insert a bubble when an operand is not yet available                                                    |
+| Pipeline flushing | Discard incorrectly fetched instructions and redirect execution after control-flow changes                                          |
+| Branch prediction | Predict branch direction and target to reduce control-flow penalties                                                                |
 
 For example, a dependent instruction immediately following `LW` may require a stall because the loaded value is not available until the memory stage. The forwarding unit can then supply the result when it becomes available.
 
@@ -130,14 +130,14 @@ See report §3.2, particularly printed pp. 52–58, for the prediction and recov
 
 Representative operations documented in the design and benchmark tables:
 
-| Category | Instructions |
-| --- | --- |
+| Category                      | Instructions                            |
+| ----------------------------- | --------------------------------------- |
 | Register arithmetic and logic | `ADD`, `SUB`, `AND`, `OR`, `XOR`, `NOR` |
-| Comparisons and shifts | `SLT`, `SGT`, `SLL`, `SRL` |
-| Immediate operations | `ADDI`, `ANDI`, `ORI`, `XORI`, `SLTI` |
-| Memory access | `LW`, `SW` |
-| Conditional branches | `BEQ`, `BNE` |
-| Jumps and subroutines | `J`, `JAL`, `JR` |
+| Comparisons and shifts        | `SLT`, `SGT`, `SLL`, `SRL`              |
+| Immediate operations          | `ADDI`, `ANDI`, `ORI`, `XORI`, `SLTI`   |
+| Memory access                 | `LW`, `SW`                              |
+| Conditional branches          | `BEQ`, `BNE`                            |
+| Jumps and subroutines         | `J`, `JAL`, `JR`                        |
 
 > This is a competition-specific MIPS-based subset, not a claim of full standard MIPS compatibility. The report documents custom encodings and simplified addressing conventions; use the project's own control logic and benchmark encodings when loading programs.
 
@@ -145,10 +145,10 @@ Representative operations documented in the design and benchmark tables:
 
 The development report describes two Java-based utilities in addition to the RTL designs:
 
-| Utility | Purpose |
-| --- | --- |
-| Assembler | Parses assembly instructions and labels and generates binary or hexadecimal machine code |
-| Instruction scheduler (called a compiler in the report) | Experimentally reorders independent instructions to reduce selected pipeline stalls |
+| Utility                                                 | Purpose                                                                                  |
+| ------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| Assembler                                               | Parses assembly instructions and labels and generates binary or hexadecimal machine code |
+| Instruction scheduler (called a compiler in the report) | Experimentally reorders independent instructions to reduce selected pipeline stalls      |
 
 The scheduler targets dependencies involving loads, arithmetic operations, conditional branches and register jumps. It is an experimental optimization, not a general-purpose compiler or a fully verified optimizer.
 
@@ -160,16 +160,16 @@ The report presents **14 numbered functional benchmark scenarios**, with assembl
 
 ### Comparative benchmark results
 
-| Benchmark | Workload | Single-cycle (cycles) | Pipeline (cycles) |
-| --- | --- | ---: | ---: |
-| 1 | Data manipulation | 14 | 14 |
-| 2 | Control flow | 13 | 19 |
-| 3 | Sum of numbers | 44 | 60 |
-| 4 | Binary search | 33 | 51 |
-| 5 | Minimum and maximum in an array | 96 | 144 |
-| 6 | Insertion sort | 249 | 307 |
+| Benchmark | Workload                        | Single-cycle (cycles) | Pipeline (cycles) |
+| --------- | ------------------------------- | --------------------: | ----------------: |
+| 1         | Data manipulation               |                    14 |                14 |
+| 2         | Control flow                    |                    13 |                19 |
+| 3         | Sum of numbers                  |                    44 |                60 |
+| 4         | Binary search                   |                    33 |                51 |
+| 5         | Minimum and maximum in an array |                    96 |               144 |
+| 6         | Insertion sort                  |                   249 |               307 |
 
-*Cycle counts transcribed from the report, §4.1 (printed pp. 79–93). These are reported simulation results, not independently reproduced measurements.*
+_Cycle counts transcribed from the report, §4.1 (printed pp. 79–93). These are reported simulation results, not independently reproduced measurements._
 
 ### Interpreting the results
 
@@ -237,16 +237,16 @@ These are general reproduction steps, not a tested automated build script. Exact
 
 The [Development Phase Report](Development%20Phase%20Report.pdf) is the primary technical reference.
 
-| Report section | Printed pages |
-| --- | --- |
-| Introduction and objectives | 10–11 |
-| MIPS reference architecture | 12–16 |
-| Single-cycle design | 17–30 |
-| Pipeline design and integration | 31–63 |
-| Java assembler | 64–71 |
-| Experimental compiler / scheduler | 72–77 |
-| Evaluation and functional benchmarks | 78–103 |
-| Conclusion and future work | 104–105 |
+| Report section                       | Printed pages |
+| ------------------------------------ | ------------- |
+| Introduction and objectives          | 10–11         |
+| MIPS reference architecture          | 12–16         |
+| Single-cycle design                  | 17–30         |
+| Pipeline design and integration      | 31–63         |
+| Java assembler                       | 64–71         |
+| Experimental compiler / scheduler    | 72–77         |
+| Evaluation and functional benchmarks | 78–103        |
+| Conclusion and future work           | 104–105       |
 
 ## Future work
 
@@ -256,19 +256,6 @@ The [Development Phase Report](Development%20Phase%20Report.pdf) is the primary 
 - Improve and verify instruction scheduling across control-flow and memory dependencies.
 - Add reproducible simulation scripts and automated regression checks.
 - Evaluate further pipeline optimizations and standardized benchmarks.
-
-## Team and competition
-
-**The Chip Champs — University of Jordan**
-
-| Team member |
-| --- |
-| [Qusai Saifan](https://github.com/Qusai62) |
-| Essa Mutawe |
-| Alaa Almallah |
-| Marah Alzubi |
-
-This repository presents a collaborative academic competition project. Individual module ownership is not specified here; the technical achievements are attributed to the team. The top-10 placement is team-reported and is not independently certified by the development report.
 
 ## Attribution and usage
 
