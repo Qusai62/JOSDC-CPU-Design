@@ -1,0 +1,476 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/SDC24_QP_Pipeline_baseline/simulation/questa
+vadder
+Z1 !s110 1738945121
+!i10b 1
+!s100 gBM;hF6Ljc_F[zz5jLd422
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IT`>hM_IU:R556_`eTHjc32
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1727338472
+8D:/SDC24_QP_Pipeline_baseline/adder.v
+FD:/SDC24_QP_Pipeline_baseline/adder.v
+!i122 8
+L0 3 12
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1738945120.000000
+!s107 D:/SDC24_QP_Pipeline_baseline/adder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/SDC24_QP_Pipeline_baseline|D:/SDC24_QP_Pipeline_baseline/adder.v|
+!i113 1
+Z6 o-vlog01compat -work work
+Z7 !s92 -vlog01compat -work work +incdir+D:/SDC24_QP_Pipeline_baseline
+Z8 tCvgOpt 0
+vALU
+Z9 !s110 1738945119
+!i10b 1
+!s100 TH<MXYgMUONGcPah<L@9U1
+R2
+IOD5_I;[<bOKR=PD4;c:780
+R3
+R0
+w1734206502
+8D:/SDC24_QP_Pipeline_baseline/ALU.v
+FD:/SDC24_QP_Pipeline_baseline/ALU.v
+!i122 4
+L0 1 68
+R4
+r1
+!s85 0
+31
+Z10 !s108 1738945119.000000
+!s107 D:/SDC24_QP_Pipeline_baseline/ALU.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/SDC24_QP_Pipeline_baseline|D:/SDC24_QP_Pipeline_baseline/ALU.v|
+!i113 1
+R6
+R7
+R8
+n@a@l@u
+vANDGate
+R1
+!i10b 1
+!s100 [7AXbFTB0;hR?Q`mojBNS0
+R2
+IM=`Fa1U6KTjS8MAChHfa13
+R3
+R0
+w1726785912
+8D:/SDC24_QP_Pipeline_baseline/ANDGate.v
+FD:/SDC24_QP_Pipeline_baseline/ANDGate.v
+!i122 9
+L0 1 7
+R4
+r1
+!s85 0
+31
+Z11 !s108 1738945121.000000
+!s107 D:/SDC24_QP_Pipeline_baseline/ANDGate.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/SDC24_QP_Pipeline_baseline|D:/SDC24_QP_Pipeline_baseline/ANDGate.v|
+!i113 1
+R6
+R7
+R8
+n@a@n@d@gate
+vBranchPredictor
+Z12 !s110 1738945124
+!i10b 1
+!s100 AH874V;YO1=oAZYEn1A220
+R2
+IDVH<H:^iN`No2`zW2E;cT2
+R3
+R0
+w1734007726
+8D:/SDC24_QP_Pipeline_baseline/BranchPredictor.v
+FD:/SDC24_QP_Pipeline_baseline/BranchPredictor.v
+!i122 18
+L0 1 66
+R4
+r1
+!s85 0
+31
+Z13 !s108 1738945124.000000
+!s107 D:/SDC24_QP_Pipeline_baseline/BranchPredictor.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/SDC24_QP_Pipeline_baseline|D:/SDC24_QP_Pipeline_baseline/BranchPredictor.v|
+!i113 1
+R6
+R7
+R8
+n@branch@predictor
+vcomparetor
+Z14 !s110 1738945123
+!i10b 1
+!s100 m`S6V>O76]0S3D21A^h0=1
+R2
+I9TLYY`g<dUN_nYB5FTe1Y3
+R3
+R0
+w1730475114
+8D:/SDC24_QP_Pipeline_baseline/comparetor.v
+FD:/SDC24_QP_Pipeline_baseline/comparetor.v
+!i122 14
+L0 1 9
+R4
+r1
+!s85 0
+31
+Z15 !s108 1738945122.000000
+!s107 D:/SDC24_QP_Pipeline_baseline/comparetor.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/SDC24_QP_Pipeline_baseline|D:/SDC24_QP_Pipeline_baseline/comparetor.v|
+!i113 1
+R6
+R7
+R8
+vcontrolUnit
+R9
+!i10b 1
+!s100 kK`HflmT<b03@D0hmEY:?3
+R2
+IQDGmg8@_6MOYeknF=H;Vk3
+R3
+R0
+w1734002818
+8D:/SDC24_QP_Pipeline_baseline/controlUnit.v
+FD:/SDC24_QP_Pipeline_baseline/controlUnit.v
+!i122 3
+L0 1 281
+R4
+r1
+!s85 0
+31
+R10
+!s107 D:/SDC24_QP_Pipeline_baseline/controlUnit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/SDC24_QP_Pipeline_baseline|D:/SDC24_QP_Pipeline_baseline/controlUnit.v|
+!i113 1
+R6
+R7
+R8
+ncontrol@unit
+vdataMemory
+R1
+!i10b 1
+!s100 `b@m8UV<>2A2XBlWX5zL40
+R2
+I?PNO4F[:7Q70M>6Vo3Ld;1
+R3
+R0
+w1726835572
+8D:/SDC24_QP_Pipeline_baseline/dataMemory.v
+FD:/SDC24_QP_Pipeline_baseline/dataMemory.v
+!i122 11
+L0 40 70
+R4
+r1
+!s85 0
+31
+R11
+!s107 D:/SDC24_QP_Pipeline_baseline/dataMemory.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/SDC24_QP_Pipeline_baseline|D:/SDC24_QP_Pipeline_baseline/dataMemory.v|
+!i113 1
+R6
+R7
+R8
+ndata@memory
+vforwarding_unit
+R14
+!i10b 1
+!s100 DQjl6KjbN7`0>__GkN^<^2
+R2
+I6KW^Z]bCCIIEC_P?NooN43
+R3
+R0
+w1732137870
+8D:/SDC24_QP_Pipeline_baseline/forwarding_unit.v
+FD:/SDC24_QP_Pipeline_baseline/forwarding_unit.v
+!i122 15
+L0 1 187
+R4
+r1
+!s85 0
+31
+Z16 !s108 1738945123.000000
+!s107 D:/SDC24_QP_Pipeline_baseline/forwarding_unit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/SDC24_QP_Pipeline_baseline|D:/SDC24_QP_Pipeline_baseline/forwarding_unit.v|
+!i113 1
+R6
+R7
+R8
+vhazard_detection_unit
+R14
+!i10b 1
+!s100 6iT1:T_aUfo2Z^YIGC0032
+R2
+IP^I^oi969Wjl>ce91K;>G2
+R3
+R0
+Z17 w1734002726
+8D:/SDC24_QP_Pipeline_baseline/hazard_detection_unit.v
+FD:/SDC24_QP_Pipeline_baseline/hazard_detection_unit.v
+!i122 16
+L0 1 201
+R4
+r1
+!s85 0
+31
+R16
+!s107 D:/SDC24_QP_Pipeline_baseline/hazard_detection_unit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/SDC24_QP_Pipeline_baseline|D:/SDC24_QP_Pipeline_baseline/hazard_detection_unit.v|
+!i113 1
+R6
+R7
+R8
+vinstructionMemory
+R1
+!i10b 1
+!s100 M@N0[ibofIPRMRYTIMSTi1
+R2
+IY;PlW0D[KO>J9Raca?jn>0
+R3
+R0
+w1726835690
+8D:/SDC24_QP_Pipeline_baseline/instructionMemory.v
+FD:/SDC24_QP_Pipeline_baseline/instructionMemory.v
+!i122 10
+L0 40 62
+R4
+r1
+!s85 0
+31
+R11
+!s107 D:/SDC24_QP_Pipeline_baseline/instructionMemory.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/SDC24_QP_Pipeline_baseline|D:/SDC24_QP_Pipeline_baseline/instructionMemory.v|
+!i113 1
+R6
+R7
+R8
+ninstruction@memory
+vmux2x1
+Z18 !s110 1738945120
+!i10b 1
+!s100 4M^A:Ag]085:BGa<AUCME3
+R2
+IaNT;36<nWD:P:Z`50W3Ya2
+R3
+R0
+w1727176022
+8D:/SDC24_QP_Pipeline_baseline/mux2x1.v
+FD:/SDC24_QP_Pipeline_baseline/mux2x1.v
+!i122 7
+L0 1 13
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/SDC24_QP_Pipeline_baseline/mux2x1.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/SDC24_QP_Pipeline_baseline|D:/SDC24_QP_Pipeline_baseline/mux2x1.v|
+!i113 1
+R6
+R7
+R8
+vmux4x1
+Z19 !s110 1738945122
+!i10b 1
+!s100 DFHG<U@W><YJOm04i3O1`1
+R2
+IWjm6UdioJCk[IKoJjR5B91
+R3
+R0
+w1730470518
+8D:/SDC24_QP_Pipeline_baseline/mux4x1.v
+FD:/SDC24_QP_Pipeline_baseline/mux4x1.v
+!i122 13
+L0 1 16
+R4
+r1
+!s85 0
+31
+R15
+!s107 D:/SDC24_QP_Pipeline_baseline/mux4x1.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/SDC24_QP_Pipeline_baseline|D:/SDC24_QP_Pipeline_baseline/mux4x1.v|
+!i113 1
+R6
+R7
+R8
+vpipeline
+R19
+!i10b 1
+!s100 z0Dl0LcD8J_Z9o0^00iO<3
+R2
+I331D<<zDRh2U5Q=QenRFZ2
+R3
+R0
+w1730563792
+8D:/SDC24_QP_Pipeline_baseline/pipeline.v
+FD:/SDC24_QP_Pipeline_baseline/pipeline.v
+!i122 12
+L0 1 17
+R4
+r1
+!s85 0
+31
+R15
+!s107 D:/SDC24_QP_Pipeline_baseline/pipeline.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/SDC24_QP_Pipeline_baseline|D:/SDC24_QP_Pipeline_baseline/pipeline.v|
+!i113 1
+R6
+R7
+R8
+vprocessor
+!s110 1738945118
+!i10b 1
+!s100 F67J>5G^LNRS:Q;?004fo0
+R2
+I4BjAMWA?13fcQUgAd2Y9A0
+R3
+R0
+w1734007724
+8D:/SDC24_QP_Pipeline_baseline/processor.v
+FD:/SDC24_QP_Pipeline_baseline/processor.v
+!i122 1
+L0 1 197
+R4
+r1
+!s85 0
+31
+!s108 1738945118.000000
+!s107 D:/SDC24_QP_Pipeline_baseline/processor.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/SDC24_QP_Pipeline_baseline|D:/SDC24_QP_Pipeline_baseline/processor.v|
+!i113 1
+R6
+R7
+R8
+vprogramCounter
+R18
+!i10b 1
+!s100 4T>lEj:azVgG;oh3f7TB=3
+R2
+I1:aPdH2QL4mAW7?ZOEf4Q0
+R3
+R0
+w1734008250
+8D:/SDC24_QP_Pipeline_baseline/programCounter.v
+FD:/SDC24_QP_Pipeline_baseline/programCounter.v
+!i122 6
+L0 1 31
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/SDC24_QP_Pipeline_baseline/programCounter.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/SDC24_QP_Pipeline_baseline|D:/SDC24_QP_Pipeline_baseline/programCounter.v|
+!i113 1
+R6
+R7
+R8
+nprogram@counter
+vregisterFile
+R9
+!i10b 1
+!s100 eVkNQTTz7A3QBdnbGRldo1
+R2
+ITDoZMCazg4dO6_0K2nQe73
+R3
+R0
+R17
+8D:/SDC24_QP_Pipeline_baseline/registerFile.v
+FD:/SDC24_QP_Pipeline_baseline/registerFile.v
+!i122 2
+L0 3 45
+R4
+r1
+!s85 0
+31
+R10
+!s107 D:/SDC24_QP_Pipeline_baseline/registerFile.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/SDC24_QP_Pipeline_baseline|D:/SDC24_QP_Pipeline_baseline/registerFile.v|
+!i113 1
+R6
+R7
+R8
+nregister@file
+vsignextender
+R18
+!i10b 1
+!s100 ;W[EIAaF>4[?XPFIQ^`751
+R2
+IjXaj2?LcMm`KeMUQYeRlc2
+R3
+R0
+w1727339088
+8D:/SDC24_QP_Pipeline_baseline/signextender.v
+FD:/SDC24_QP_Pipeline_baseline/signextender.v
+!i122 5
+L0 4 12
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/SDC24_QP_Pipeline_baseline/signextender.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/SDC24_QP_Pipeline_baseline|D:/SDC24_QP_Pipeline_baseline/signextender.v|
+!i113 1
+R6
+R7
+R8
+vtestbench
+!s110 1738945125
+!i10b 1
+!s100 9kYZcJ129kS1:8^Q2?TEh1
+R2
+IN?i1R3DQ=`CFjhlZj_Kgc1
+R3
+R0
+w1738929978
+8D:/SDC24_QP_Pipeline_baseline/testbench.v
+FD:/SDC24_QP_Pipeline_baseline/testbench.v
+!i122 19
+L0 2 26
+R4
+r1
+!s85 0
+31
+!s108 1738945125.000000
+!s107 D:/SDC24_QP_Pipeline_baseline/testbench.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/SDC24_QP_Pipeline_baseline|D:/SDC24_QP_Pipeline_baseline/testbench.v|
+!i113 1
+R6
+R7
+R8
+vZeroExtend
+R12
+!i10b 1
+!s100 9dNKE8n>UFHG0:lN==Q:R1
+R2
+IE6QLfIL_58SLm0j9EEch=1
+R3
+R0
+w1732135914
+8D:/SDC24_QP_Pipeline_baseline/ZeroExtend.v
+FD:/SDC24_QP_Pipeline_baseline/ZeroExtend.v
+!i122 17
+L0 1 12
+R4
+r1
+!s85 0
+31
+R13
+!s107 D:/SDC24_QP_Pipeline_baseline/ZeroExtend.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/SDC24_QP_Pipeline_baseline|D:/SDC24_QP_Pipeline_baseline/ZeroExtend.v|
+!i113 1
+R6
+R7
+R8
+n@zero@extend

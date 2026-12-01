@@ -1,0 +1,49 @@
+-- Copyright (C) 2024  Intel Corporation. All rights reserved.
+-- Your use of Intel Corporation's design tools, logic functions 
+-- and other software and tools, and any partner logic 
+-- functions, and any output files from any of the foregoing 
+-- (including device programming or simulation files), and any 
+-- associated documentation or information are expressly subject 
+-- to the terms and conditions of the Intel Program License 
+-- Subscription Agreement, the Intel Quartus Prime License Agreement,
+-- the Intel FPGA IP License Agreement, or other applicable license
+-- agreement, including, without limitation, that your use is for
+-- the sole purpose of programming logic devices manufactured by
+-- Intel and sold by Intel or its authorized distributors.  Please
+-- refer to the applicable agreement for further details, at
+-- https://fpgasoftware.intel.com/eula.
+
+-- Quartus Prime generated Memory Initialization File (.mif)
+
+WIDTH=32;
+DEPTH=256;
+
+ADDRESS_RADIX=HEX;
+DATA_RADIX=HEX;
+
+CONTENT BEGIN
+	000  :   2001FFFB;
+	001  :   20020005;
+	002  :   20030005;
+	003  :   20040020;
+	004  :   10620002;
+	005  :   20000000;
+	006  :   0C000002;
+	007  :   14620001;
+	008  :   20000000;
+	009  :   28270000;
+	00A  :   14070002;
+	00B  :   20000000;
+	00C  :   0C000007;
+	00D  :   28480000;
+	00E  :   10080002;
+	00F  :   20000000;
+	010  :   0C000015;
+	011  :   0C000014;
+	012  :   20000000;
+	013  :   0C000011;
+	014  :   00800008;
+	015  :   20000000;
+	016  :   28000000;
+	[017..0FF]  :   00000000;
+END;

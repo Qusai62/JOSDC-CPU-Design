@@ -1,0 +1,476 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/simulation/modelsim
+vadder
+Z1 !s110 1732381047
+!i10b 1
+!s100 gBM;hF6Ljc_F[zz5jLd422
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I1kQ3g534UH;YR]Ki5oXF82
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1727338471
+8C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/adder.v
+FC:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/adder.v
+!i122 7
+L0 3 12
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1732381047.000000
+!s107 C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/adder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline|C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/adder.v|
+!i113 1
+Z6 o-vlog01compat -work work
+Z7 !s92 -vlog01compat -work work +incdir+C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline
+Z8 tCvgOpt 0
+vALU
+Z9 !s110 1732381046
+!i10b 1
+!s100 zYdZAk=Ji@1]W?HG_4@kd0
+R2
+Idn:fVAXlAR8cURLzV0AGz1
+R3
+R0
+w1731004195
+8C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/ALU.v
+FC:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/ALU.v
+!i122 3
+L0 1 61
+R4
+r1
+!s85 0
+31
+Z10 !s108 1732381046.000000
+!s107 C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/ALU.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline|C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/ALU.v|
+!i113 1
+R6
+R7
+R8
+n@a@l@u
+vANDGate
+R1
+!i10b 1
+!s100 [7AXbFTB0;hR?Q`mojBNS0
+R2
+I]4?>2EMj0hiNe7OM9=e<j3
+R3
+R0
+w1726785912
+8C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/ANDGate.v
+FC:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/ANDGate.v
+!i122 8
+L0 1 7
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/ANDGate.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline|C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/ANDGate.v|
+!i113 1
+R6
+R7
+R8
+n@a@n@d@gate
+vBranchPredictor
+Z11 !s110 1732381052
+!i10b 1
+!s100 k_lHA2KP6dTO23U^589de1
+R2
+IUBOM0KKma^K:>7A5kfT2n0
+R3
+R0
+w1732363105
+8C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/BranchPredictor.v
+FC:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/BranchPredictor.v
+!i122 17
+L0 1 63
+R4
+r1
+!s85 0
+31
+!s108 1732381051.000000
+!s107 C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/BranchPredictor.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline|C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/BranchPredictor.v|
+!i113 1
+R6
+R7
+R8
+n@branch@predictor
+vcomparetor
+Z12 !s110 1732381049
+!i10b 1
+!s100 m`S6V>O76]0S3D21A^h0=1
+R2
+ID92<5lLYD_iZjH79;kCK]3
+R3
+R0
+w1730475114
+8C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/comparetor.v
+FC:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/comparetor.v
+!i122 13
+L0 1 9
+R4
+r1
+!s85 0
+31
+Z13 !s108 1732381049.000000
+!s107 C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/comparetor.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline|C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/comparetor.v|
+!i113 1
+R6
+R7
+R8
+vcontrolUnit
+R9
+!i10b 1
+!s100 4TPFh5T7SOF`7=mN<C1Fm0
+R2
+I80z2>?fPHN7Hlll:d_c3O2
+R3
+R0
+w1732310700
+8C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/controlUnit.v
+FC:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/controlUnit.v
+!i122 2
+L0 1 270
+R4
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/controlUnit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline|C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/controlUnit.v|
+!i113 1
+R6
+R7
+R8
+ncontrol@unit
+vdataMemory
+Z14 !s110 1732381048
+!i10b 1
+!s100 `b@m8UV<>2A2XBlWX5zL40
+R2
+ISGBKd25[Uaem=8[k[gY<d0
+R3
+R0
+w1726835572
+8C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/dataMemory.v
+FC:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/dataMemory.v
+!i122 10
+L0 40 70
+R4
+r1
+!s85 0
+31
+Z15 !s108 1732381048.000000
+!s107 C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/dataMemory.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline|C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/dataMemory.v|
+!i113 1
+R6
+R7
+R8
+ndata@memory
+vforwarding_unit
+Z16 !s110 1732381050
+!i10b 1
+!s100 DQjl6KjbN7`0>__GkN^<^2
+R2
+Ia14E`VN_@^VU`b1hRU?AG2
+R3
+R0
+w1732137869
+8C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/forwarding_unit.v
+FC:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/forwarding_unit.v
+!i122 14
+L0 1 187
+R4
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/forwarding_unit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline|C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/forwarding_unit.v|
+!i113 1
+R6
+R7
+R8
+vhazard_detection_unit
+R16
+!i10b 1
+!s100 d3inU2Q_bG?OHEb@:M:E`0
+R2
+ITE22eSoJIJ`ojmODl0Cz41
+R3
+R0
+w1732041152
+8C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/hazard_detection_unit.v
+FC:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/hazard_detection_unit.v
+!i122 15
+L0 1 199
+R4
+r1
+!s85 0
+31
+Z17 !s108 1732381050.000000
+!s107 C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/hazard_detection_unit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline|C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/hazard_detection_unit.v|
+!i113 1
+R6
+R7
+R8
+vinstructionMemory
+R14
+!i10b 1
+!s100 M@N0[ibofIPRMRYTIMSTi1
+R2
+I1aG=aJ>HigS9JVSMNcoh@2
+R3
+R0
+w1726835690
+8C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/instructionMemory.v
+FC:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/instructionMemory.v
+!i122 9
+L0 40 62
+R4
+r1
+!s85 0
+31
+R15
+!s107 C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/instructionMemory.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline|C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/instructionMemory.v|
+!i113 1
+R6
+R7
+R8
+ninstruction@memory
+vmux2x1
+R1
+!i10b 1
+!s100 4M^A:Ag]085:BGa<AUCME3
+R2
+IB<`ff3i@?L<E7gY9ADo<k1
+R3
+R0
+w1727176022
+8C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/mux2x1.v
+FC:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/mux2x1.v
+!i122 6
+L0 1 13
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/mux2x1.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline|C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/mux2x1.v|
+!i113 1
+R6
+R7
+R8
+vmux4x1
+R12
+!i10b 1
+!s100 DFHG<U@W><YJOm04i3O1`1
+R2
+IXH7O2SDG6E8l]1V]2?^F_0
+R3
+R0
+w1730470517
+8C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/mux4x1.v
+FC:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/mux4x1.v
+!i122 12
+L0 1 16
+R4
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/mux4x1.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline|C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/mux4x1.v|
+!i113 1
+R6
+R7
+R8
+vpipeline
+R14
+!i10b 1
+!s100 z0Dl0LcD8J_Z9o0^00iO<3
+R2
+IJZX9OCFOkiU_RiKMPj2ee2
+R3
+R0
+w1730563791
+8C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/pipeline.v
+FC:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/pipeline.v
+!i122 11
+L0 1 17
+R4
+r1
+!s85 0
+31
+R15
+!s107 C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/pipeline.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline|C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/pipeline.v|
+!i113 1
+R6
+R7
+R8
+vprocessor
+Z18 !s110 1732381045
+!i10b 1
+!s100 @eLLPDHjVHJh;C5zLoe]D2
+R2
+IJ>fD7K7Le@Cb_lk8YCMnG3
+R3
+R0
+w1732369127
+8C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/processor.v
+FC:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/processor.v
+!i122 0
+L0 1 197
+R4
+r1
+!s85 0
+31
+Z19 !s108 1732381045.000000
+!s107 C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/processor.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline|C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/processor.v|
+!i113 1
+R6
+R7
+R8
+vprogramCounter
+R1
+!i10b 1
+!s100 Tk_:3bBHJH:gT=]]7f?K;1
+R2
+IoImXaHZBg]<=Qm6Y<]]zX0
+R3
+R0
+w1730563739
+8C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/programCounter.v
+FC:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/programCounter.v
+!i122 5
+L0 1 30
+R4
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/programCounter.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline|C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/programCounter.v|
+!i113 1
+R6
+R7
+R8
+nprogram@counter
+vregisterFile
+R18
+!i10b 1
+!s100 h0loVfL^Xc]hV12_RJmk_3
+R2
+I8I>fW8Ja;3Xe8ZLOH=>B52
+R3
+R0
+w1732204008
+8C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/registerFile.v
+FC:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/registerFile.v
+!i122 1
+L0 3 44
+R4
+r1
+!s85 0
+31
+R19
+!s107 C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/registerFile.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline|C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/registerFile.v|
+!i113 1
+R6
+R7
+R8
+nregister@file
+vsignextender
+R9
+!i10b 1
+!s100 ;W[EIAaF>4[?XPFIQ^`751
+R2
+IaQKmWIh]eGYOUe=:O;HTD2
+R3
+R0
+w1727339087
+8C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/signextender.v
+FC:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/signextender.v
+!i122 4
+L0 4 12
+R4
+r1
+!s85 0
+31
+R10
+!s107 C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/signextender.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline|C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/signextender.v|
+!i113 1
+R6
+R7
+R8
+vtestbench
+R11
+!i10b 1
+!s100 ?n1`]cj_TYS8T:YQ7bOjj0
+R2
+Ik`aA0:lboXmPoC6:dWhk]3
+R3
+R0
+w1730409538
+8C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/testbench.v
+FC:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/testbench.v
+!i122 18
+L0 2 19
+R4
+r1
+!s85 0
+31
+!s108 1732381052.000000
+!s107 C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/testbench.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline|C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/testbench.v|
+!i113 1
+R6
+R7
+R8
+vZeroExtend
+!s110 1732381051
+!i10b 1
+!s100 9dNKE8n>UFHG0:lN==Q:R1
+R2
+IJVh7P@fj:4n32?mGYm4Yz3
+R3
+R0
+w1732135913
+8C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/ZeroExtend.v
+FC:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/ZeroExtend.v
+!i122 16
+L0 1 12
+R4
+r1
+!s85 0
+31
+R17
+!s107 C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/ZeroExtend.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline|C:/Users/toshib/Desktop/SDC24_QP_SingleCycle_baseline/SDC24_QP_SingleCycle_baseline/ZeroExtend.v|
+!i113 1
+R6
+R7
+R8
+n@zero@extend
